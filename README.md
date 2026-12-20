@@ -1,4 +1,4 @@
-﻿# InfinityNikkiSteamCNLaunchWrapper
+﻿# Infinity Nikki Steam CN Launch Wrapper
 
 在《无限暖暖》Steam 国服客户端**登录官服账号**, 并**绕过官方启动器**, 直接启动游戏进程
 
