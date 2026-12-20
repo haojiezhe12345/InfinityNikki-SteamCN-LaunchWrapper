@@ -1,5 +1,34 @@
-// InfinityNikkiSteamCNLaunchWrapper.cpp : Defines the entry point for the application.
+﻿// InfinityNikkiSteamCNLaunchWrapper.cpp : Defines the entry point for the application.
 //
+
+/*
+功能描述:
+
+程序启动时, 显示界面:
+```
+选择想要在哪个服务器游玩:
+- CN (官服,叠纸账号)   - CNS (Steam渠道服,Steam账号)
+
+[ ] 以 Steam Deck 模式启动
+
+[确定] [取消]
+```
+
+显示此窗口前, 先检查当前目录是否存在 `InfinityNikki.exe`, 若不存在, 则弹出 `找不到 InfinityNikki.exe, 请将本程序放在 InfinityNikki 目录下运行`, 给一个确定按钮, 点击后退出程序
+
+若选择 CN 服务器, 则:
+- 在 `InfinityNikki.exe` 中查找 `-CurrentPackageArea=CNS`, 替换为 `-CurrentPackageArea=CN `, 但不要写入原文件, 而是写入 `InfinityNikkiCN.exe`
+- 然后拉起进程 `InfinityNikkiCN.exe -SkipLauncherTokenCheck`
+
+若选择 CNS 服务器, 则拉起 `InfinityNikki.exe -SkipLauncherTokenCheck` 即可
+
+若勾选了 Steam Deck 模式, 则不传 `-SkipLauncherTokenCheck`, 而是传 `-SkipLauncherTokenCheck_SD`
+
+拉起游戏进程后, 关闭窗口, 等待进程退出, 不要直接退出程序
+
+Todo: 可能还需要去掉修改过的 exe 的数字签名, 否则可能会被拦截, 但先不处理
+
+*/
 
 #include "framework.h"
 #include "InfinityNikkiSteamCNLaunchWrapper.h"
