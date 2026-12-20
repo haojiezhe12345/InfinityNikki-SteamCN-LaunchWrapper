@@ -1,18 +1,20 @@
 ﻿# InfinityNikkiSteamCNLaunchWrapper
 
-在《无限暖暖》Steam 国服客户端登录官服账号, 并绕过官方启动器, 直接启动游戏进程
+在《无限暖暖》Steam 国服客户端**登录官服账号**, 并**绕过官方启动器**, 直接启动游戏进程
 
-旨在让 Steam 客户端维护游戏更新, 免去官方启动器更新, 以及实现 Steam 渠道服和官服共用同一份游戏文件, 节省磁盘空间, 避免双重更新
+旨在让 Steam 客户端维护游戏更新, 免去官方启动器更新, 以及实现 Steam 渠道服和官服**共用同一份游戏文件, 节省磁盘空间, 避免双重更新**
 
 ## 使用方法
 
 - 在 Steam 库中右键游戏, 选择 `管理` -> `浏览本地文件`, 进入 `InfinityNikki` 目录
-- 将 `InfinityNikkiSteamCNLaunchWrapper.exe` 放入该目录, 使其与 `InfinityNikki.exe` 处于同一个文件夹下
+- 将 `InfinityNikkiSteamCNLaunchWrapper.exe` 放入该目录, **使其与 `InfinityNikki.exe` 处于同一个文件夹下**
 - 在 Steam 库中右键游戏, 选择 `属性` -> `启动选项`, 填入
   ```
   "<Steam安装目录或游戏库目录>\steamapps\common\Infinity Nikki\InfinityNikki\InfinityNikkiSteamCNLaunchWrapper.exe" %command%
   ```
+  ![](Screenshots/exe_and_steam_launch_options.png)
 - 然后启动游戏, 选择想要启动 Steam 服或是官服, 即可自动修补 `InfinityNikki.exe` 并拉起进程
+  ![](Screenshots/main.png)
 
 > 您无需备份, 也无需修改任何文件, 本程序不会被游戏自动更新覆盖  
 > 不想要时, 只需删除 `InfinityNikkiSteamCNLaunchWrapper.exe`, 并清空启动选项即可恢复原状
