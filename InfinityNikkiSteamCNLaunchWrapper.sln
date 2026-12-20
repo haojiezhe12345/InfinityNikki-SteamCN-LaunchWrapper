@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37806.7 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "InfinityNikkiSteamCNLaunchWrapper", "InfinityNikkiSteamCNLaunchWrapper.vcxproj", "{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}.Debug|x64.ActiveCfg = Debug|x64
+		{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}.Debug|x64.Build.0 = Debug|x64
+		{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}.Debug|x86.ActiveCfg = Debug|Win32
+		{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}.Debug|x86.Build.0 = Debug|Win32
+		{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}.Release|x64.ActiveCfg = Release|x64
+		{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}.Release|x64.Build.0 = Release|x64
+		{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}.Release|x86.ActiveCfg = Release|Win32
+		{8CEAB750-86DF-4CBC-A31C-DB3D14393C21}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C814A3F0-0EDF-471F-8330-D7C554C614BE}
+	EndGlobalSection
+EndGlobal
