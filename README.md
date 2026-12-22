@@ -4,6 +4,8 @@
 
 旨在让 Steam 客户端维护游戏更新, 免去官方启动器更新, 以及实现 Steam 渠道服和官服**共用同一份游戏文件, 节省磁盘空间, 避免双重更新**
 
+**进阶项目: [《无限暖暖》官服/B服/Steam/国际服共用文件](https://github.com/haojiezhe12345/InfinityNikkiRegionSwitcher)**
+
 ## 使用方法
 
 - 在 Steam 库中右键游戏, 选择 `管理` -> `浏览本地文件`, 进入 `InfinityNikki` 目录
@@ -51,7 +53,7 @@ InfinityNikki\InfinityNikki.exe -SkipLauncherTokenCheck_SD
 
 经对比, 官服和 Steam 的 `X6Game\Binaries\Win64` 下所有可执行文件均一致, 包括 `X6Game-Win64-Shipping.exe`, 由此判断客户端本体是通过 `CurrentPackageArea` 参数决定调用 Steam 登录还是显示叠纸账号登录
 
-通过对比官服和 Steam 的 `InfinityNikki.exe`, 发现部分字符串不一样, 其中就包含硬编码的 `-CurrentPackageArea=` 参数, UTF-16 编码, 用十六进制编辑器把 `CNS` 改为 `CN ` (注意是把 `S`替换为空格, 而不是终止符 `00`) 即可修改向 `X6Game-Win64-Shipping.exe` 传递的参数, 使其工作在官服模式下
+通过对比官服和 Steam 的 `InfinityNikki.exe`, 发现部分字符串不一样, 其中就包含硬编码的 `-CurrentPackageArea=` 参数, UTF-16 编码, 用十六进制编辑器把 `CNS` 改为 `CN ` (注意是把 `S` 替换为空格, 而不是终止符 `00`) 即可修改向 `X6Game-Win64-Shipping.exe` 传递的参数, 使其工作在官服模式下
 
 此外, `InfinityNikki.exe` 重命名后也仍能工作, 所以我们无需修改原文件, 只用复制一份再进行修改即可
 
